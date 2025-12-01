@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <parameter name="firstName" value="Rama"/>
+    <parameter name="uname" value="DemoCsr"/>
+    <parameter name="pass" value="crmsfa"/>
+    <parameter name="companyName" value="TL"/>
+    <parameter name="LastName" value="L"/>
+    <parameter name="url" value="http://leaftaps.com/opentaps/"/>
+    <classes>
+      <class name="test.classes.LeadTest">
+        <methods>
+          <include name="verifyLeadCreation" invocation-numbers="0"/>
+          <include name="browserLaunch"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- test.classes.LeadTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
