@@ -8,7 +8,7 @@ import org.openqa.selenium.support.PageFactory;
 public class LeadPage {
 	private WebDriver driver;
 	
-	@FindBy(partialLinkText="CRM/SFA")
+	@FindBy(className="crmsfa")
 	WebElement crmLink;
 	
 	@FindBy(linkText="Leads")

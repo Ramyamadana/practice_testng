@@ -3,7 +3,7 @@
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Test(failed)">
     <parameter name="firstName" value="Rama"/>
-    <parameter name="uname" value="DemoCsr"/>
+    <parameter name="uname" value="DemoSalesManager"/>
     <parameter name="pass" value="crmsfa"/>
     <parameter name="companyName" value="TL"/>
     <parameter name="LastName" value="L"/>

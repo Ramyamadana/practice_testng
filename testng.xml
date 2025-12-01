@@ -3,7 +3,7 @@
 <suite name="Suite">
   <test thread-count="5" name="Test">
 	<parameter name="url" value="http://leaftaps.com/opentaps/"></parameter>
-	<parameter name="uname" value="DemoCsr"></parameter>
+	<parameter name="uname" value="DemoSalesManager"></parameter>	
 	<parameter name="pass" value="crmsfa"></parameter>
 	
 	<parameter name="firstName" value="Rama"></parameter>
